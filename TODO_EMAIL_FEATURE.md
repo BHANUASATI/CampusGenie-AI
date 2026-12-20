@@ -3,7 +3,7 @@
 ## Overview
 This feature adds email notification capabilities to the student dashboard todo system, allowing students to receive email reminders for their academic and personal tasks at scheduled times.  
           
-## Features Added
+## Features Added 
 
 ### 1. Email Notification Settings
 - **Custom Email**: Students can provide a custom email address for notifications
