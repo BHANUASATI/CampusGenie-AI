@@ -8,7 +8,7 @@ This feature adds email notification capabilities to the student dashboard todo 
 ### 1. Email Notification Settings
 - **Custom Email**: Students can provide a custom email address for notifications
 - **Scheduled Time**: Set a specific time (HH:MM format) for daily email reminders
-- **Category Selection**: Choose between Academic and Personal todo categories
+- **Category Selection**: Choose between Academic and Personal todo categories. 
 - **Enable/Disable**: Toggle email notifications on/off per todo    
         
 ### 2. Backend Components
